@@ -1,143 +1,103 @@
 
-/* Element Selector */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
+/* Basic Styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f7fa;
-    color: #333;
-    line-height: 1.6;
-}
-
-/* ID Selector */
-#header {
-    background-color: #164b85;
-    color: white;
+    margin: 0;
+    background-color: #f2f2f2;
     text-align: center;
-    padding: 30px;
 }
 
-/* Class Selector */
-.navbar {
-    background-color: #102f50;
+/* Header */
+header {
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+nav ul {
     display: flex;
     justify-content: center;
     gap: 30px;
-    padding: 15px;
+    list-style: none;
 }
 
-/* Descendant Selector */
-.navbar a {
+nav a {
     color: white;
     text-decoration: none;
-    font-weight: bold;
 }
 
-/* Link Hover State */
-.navbar a:hover {
-    color: #ffc107;
+nav a:hover {
+    color: yellow;
 }
 
-/* Grouping Selector */
-.courses h2,
-.about h2 {
-    text-align: center;
-    color: #164b85;
-    margin-bottom: 25px;
-}
-
-/* Courses Section */
-.courses {
-    padding: 50px 20px;
-}
-
-/* Flexbox Layout */
-.course-container {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-    max-width: 1100px;
-    margin: auto;
-}
-
-/* Course Cards */
-.course-card {
+/* Sections */
+section, aside {
     background-color: white;
-    width: 300px;
-    padding: 25px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    margin: 20px;
+    padding: 20px;
 }
 
-/* Course Card Heading */
-.course-card h3 {
-    color: #164b85;
-    margin-bottom: 15px;
-}
-
-/* Course Card Link */
-.course-card a {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 10px 20px;
-    background-color: #164b85;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-}
-
-/* Button Hover */
-.course-card a:hover {
-    background-color: #ffc107;
-    color: #222;
-}
-
-/* About Section */
-.about {
-    background-color: #eaf4ff;
-    text-align: center;
-    padding: 40px 20px;
+/* Images */
+img {
+    width: 60%;
+    max-width: 500px;
+    height: auto;
 }
 
 /* Footer */
 footer {
-    background-color: #102f50;
+    background-color: rgb(101, 239, 177);
     color: white;
-    text-align: center;
-    padding: 25px;
+    padding: 15px;
 }
 
-/* Responsive Design */
+/* Tablet Media Query */
 @media screen and (max-width: 768px) {
 
-    .navbar {
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    img {
+        width: 80%;
+    }
+
+    section, aside {
+        margin: 15px;
+    }
+
+}
+
+/* Mobile Media Query */
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
         flex-direction: column;
-        align-items: center;
-        gap: 10px;
+        padding: 0;
     }
 
-    .course-container {
-        flex-direction: column;
-        align-items: center;
+    img {
+        width: 100%;
     }
 
-    .course-card {
-        width: 90%;
-        max-width: 350px;
+    section, aside {
+        margin: 10px;
+        padding: 12px;
     }
 
-    #header {
-        padding: 20px;
+    body {
+        font-size: 14px;
     }
 
-    .welcome {
-        padding: 35px 15px;
-    }
 }
